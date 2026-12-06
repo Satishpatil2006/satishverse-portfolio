@@ -598,7 +598,7 @@ export default function Home() {
 
         <div className="contact-links">
           <a
-            href="mailto:YOUR_EMAIL@example.com"
+            href="mailto:satishpatilfamily.1979@gmail.com"
             className="primary-button"
           >
             <Mail size={17} /> Email me
